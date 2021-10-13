@@ -18,4 +18,4 @@
 | Forma         | Las HU tienen la forma adecuada | |
 | Completo      | El listado es completo |  |
 | Consistente   | El listado es consistente | |
-| Independiente | | |
+| Independiente | Las historias de usuario son independientes | |
