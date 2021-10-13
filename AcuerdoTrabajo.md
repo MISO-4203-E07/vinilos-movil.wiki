@@ -3,7 +3,7 @@
 * Jaime Andrés Boyacá Silva - j.boyaca@uniandes.edu.co
 * Juan Diego Alzate Páez - jd.alzate253@uniandes.edu.co
 * Yesid Felipe Tombé Castillo - y.tombe@uniandes.edu.co
- - 
+
 ## Franja Horaria Reunión Semanal Obligatoria
 * Lunes 8:30pm
 
