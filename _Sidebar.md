@@ -1,7 +1,6 @@
 Inception
 * [Acuerdo de Trabajo](AcuerdoTrabajo)
-* [Backlog](Backlog)
-* [Diseño UX/UI](UXUI)
+* [Backlog](https://github.com/juandial01/vinilos-movil/wiki/Backlog-de-producto)
 * [Diseño UX/UI](UXUI)
 
 Sprint 1
