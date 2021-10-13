@@ -1,9 +1,9 @@
 ## Integrantes
-* Andrés Aldana
-* Andrés Boyacá
-* Juan Diego Alzate
-* Yesid Tombé
-
+* Andrés David Aldana Martínez - a.aldanam@uniandes.edu.co
+* Jaime Andrés Boyacá Silva - j.boyaca@uniandes.edu.co
+* Juan Diego Alzate Páez - jd.alzate253@uniandes.edu.co
+* Yesid Felipe Tombé Castillo - y.tombe@uniandes.edu.co
+ - 
 ## Franja Horaria Reunión Semanal Obligatoria
 * Lunes 8:30pm
 
