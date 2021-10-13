@@ -2,6 +2,7 @@ Inception
 * [Acuerdo de Trabajo](AcuerdoTrabajo)
 * [Backlog](Backlog)
 * [Diseño UX/UI](UXUI)
+* [Diseño UX/UI](UXUI)
 
 Sprint 1
 
