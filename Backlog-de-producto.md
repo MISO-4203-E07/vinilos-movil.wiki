@@ -6,8 +6,8 @@
 | [HU002]() | | | |
 | [HU003]() | | |
 | [HU004]() | | | |
-| [HU005]() | | | |
-| [HU006]() | | | |
+| [HU005]() | Consultar listado de conleccionistas | Como usuario quiero ver el detalle de un artista para ampliar la información sobre él | |
+| [HU006]() | Consultar la información detallada de coleccionista | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | |
 | [HU007]() | | | |
 | [HU008]() | | | |
 
