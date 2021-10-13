@@ -1,6 +1,7 @@
 Inception
-
+* [Acuerdo de Trabajo](Pendiente)
 * [Backlog](Pendiente)
+* [Diseño UX/UI](Pendiente)
 
 Sprint 1
 
