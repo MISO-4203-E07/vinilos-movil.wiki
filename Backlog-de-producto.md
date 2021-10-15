@@ -1,6 +1,6 @@
 ## Listado de Historias de Usuario
 
-| **Código** | **Nombre** | **Descripción** | **Responsable** |
+| **Código** | **Nombre** | **Descripción** | **PHU** |
 | --- | --- | --- | --- |
 | [HU001](https://github.com/juandial01/vinilos-movil/wiki/HU001) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los ábumes para escoger los que más me interesan | |
 | [HU002](https://github.com/juandial01/vinilos-movil/wiki/HU002) | Consultar la información detallada de un álbum | Como usuario visitante quiero navegar el catálogo de los ábumes para escoger los que más me interesan | |
