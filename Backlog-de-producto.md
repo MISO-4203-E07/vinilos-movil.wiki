@@ -11,11 +11,3 @@
 | [HU007](https://github.com/juandial01/vinilos-movil/wiki/HU007) | Crear un album | Como coleccionista quiero agregar un album al listado | |
 | [HU008](https://github.com/juandial01/vinilos-movil/wiki/HU008) | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo | |
 
-
-### Revisión
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         | Las HU tienen la forma adecuada | |
-| Completo      | El listado es completo |  |
-| Consistente   | El listado es consistente | |
-| Independiente | Las historias de usuario son independientes | |
