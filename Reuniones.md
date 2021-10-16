@@ -1,0 +1,1 @@
+[Reunión 1 - Inception (14/10/2021)](https://web.microsoftstream.com/video/2495c6ec-a692-44c8-b1af-99d8484d28e1)
