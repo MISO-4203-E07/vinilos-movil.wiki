@@ -14,3 +14,6 @@
 ## Diseño UX/UI
 
 [Wireframe Navegable](https://github.com/MISO-4203-E07/vinilos-movil/wiki/UXUI)
+
+## Estimación PHU
+[Detalle Estimación PHU](https://github.com/MISO-4203-E07/vinilos-movil/wiki/EstimacionPHU)
