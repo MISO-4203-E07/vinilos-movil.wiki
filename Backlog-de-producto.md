@@ -11,3 +11,6 @@
 | [HU007](https://github.com/juandial01/vinilos-movil/wiki/HU007) | Crear un album | Como coleccionista quiero agregar un album al listado | 3|[Link](https://github.com/MISO-4203-E07/vinilos-movil/projects/1?card_filter_query=label%3Ahu001) |
 | [HU008](https://github.com/juandial01/vinilos-movil/wiki/HU008) | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo |3 | [Link](https://github.com/MISO-4203-E07/vinilos-movil/projects/1?card_filter_query=label%3Ahu008) |
 
+## Diseño UX/UI
+
+[Wireframe Navegable](https://github.com/MISO-4203-E07/vinilos-movil/wiki/UXUI)
