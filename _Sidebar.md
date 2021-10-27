@@ -4,7 +4,9 @@ Inception
 * [Tablero](https://github.com/MISO-4203-E07/vinilos-movil/projects/1)
 * [Diseño UX/UI](UXUI)
 
+
 Sprint 1
+* [Arquitectura](Arquitectura)
 
 Sprint 2
 
