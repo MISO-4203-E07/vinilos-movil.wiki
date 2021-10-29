@@ -1,5 +1,5 @@
 # Context Diagram 
-![Contexto vinilos(1)](https://user-images.githubusercontent.com/1644662/139478336-b33bfc3c-6063-4e12-a340-83075623e881.jpg)
+![Contexto vinilos](https://user-images.githubusercontent.com/1644662/139498402-28ecb144-e06b-4089-b9e0-04d9d995c446.jpg))
 # Functional View 
 ## Components Models
 ![Components Week 1](https://user-images.githubusercontent.com/31944043/138989717-9d5c2961-54de-4ceb-a05d-002ec8bc36f3.png)
