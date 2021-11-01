@@ -7,6 +7,7 @@ Inception
 
 Sprint 1
 * [Arquitectura](Arquitectura)
+* [Estrategia de pruebas](estrategia-pruebas)
 
 Sprint 2
 
