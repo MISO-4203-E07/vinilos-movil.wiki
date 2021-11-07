@@ -7,7 +7,7 @@
 ![Package Week 1)](https://user-images.githubusercontent.com/31944043/140629071-1896aa85-b373-4ec4-a54d-fcc1aef07776.png)
 
 ## Class Models
-![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/140595100-131f1f03-6ba3-466f-bff0-f6b46906e6a0.png)
+![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/140629417-68bded78-44ee-417d-a851-a928d2f6986f.png)
 # Information View
 ## Class Model
 ![Information Class Week 1](https://misw-4104-web.github.io/GuiasProyecto/assets/images/ConceptualModel.png)
