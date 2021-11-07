@@ -4,7 +4,8 @@
 ## Components Models
 ![Components Week 1](https://user-images.githubusercontent.com/31944043/138989717-9d5c2961-54de-4ceb-a05d-002ec8bc36f3.png)
 ## Package Models
-![Package Week 1)](https://user-images.githubusercontent.com/31944043/138990273-24230ee9-c397-45d7-bf1a-c6b7032f8c12.png)
+![Package Week 1)](https://user-images.githubusercontent.com/31944043/140629071-1896aa85-b373-4ec4-a54d-fcc1aef07776.png)
+
 ## Class Models
 ![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/140595100-131f1f03-6ba3-466f-bff0-f6b46906e6a0.png)
 # Information View
