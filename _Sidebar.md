@@ -8,6 +8,7 @@ Inception
 Sprint 1
 * [Arquitectura](Arquitectura)
 * [Estrategia de pruebas](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Estrategia-de-pruebas)
+* [APK](https://github.com/MISO-4203-E07/vinilos-movil/wiki/sprint1-apk)
 
 Sprint 2
 
