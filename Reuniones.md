@@ -9,3 +9,6 @@
 * [Reunión 3 - Sprint 1: Pair Programming (27/10/2021)](https://web.microsoftstream.com/video/299f1a37-216a-498b-afe2-b55c2225fe3c)
 * [Reunión 4 - Sprint 1: Pair Programming (2/11/2021)](https://web.microsoftstream.com/video/a334c5a5-09a6-4112-b475-eb4f23af9ff9)
 * [Reunión 5 - Sprint 1: Pair Programming (5/11/2021)](https://web.microsoftstream.com/video/163a29fb-f030-48fb-bc18-b41f79af8859)
+
+## Sprint 2
+* [Reunión 1 - Sprint 2 (8/11/2021)](https://web.microsoftstream.com/video/1f225631-b3f4-48b4-b573-d14d9697e6e0)
