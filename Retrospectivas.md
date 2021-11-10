@@ -1,2 +1,2 @@
 * [Retrospectiva Inception](https://miro.com/app/board/o9J_lnEAUxI=/)
-* [Retrospectiva Sprint 1](https://miro.com/app/board/o9J_lkCHW-Y=/?invite_link_id=436956654027)
+* [Retrospectiva Sprint 1](https://miro.com/app/board/o9J_lkCHW-Y=/?invite_link_id=436956654027) [(Ver Video)](https://web.microsoftstream.com/video/f1e2227f-21a1-4ee6-a906-cef39f13e595)
