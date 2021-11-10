@@ -12,6 +12,8 @@ Sprint 1
 
 Sprint 2
 
+* [Velocidad](Velocidad-Sprint-2)
+
 Sprint 3
 
 Otros
