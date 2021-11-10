@@ -13,4 +13,4 @@
 ## Sprint 2
 * [Reunión 1 - Sprint 2 (8/11/2021)](https://web.microsoftstream.com/video/1f225631-b3f4-48b4-b573-d14d9697e6e0)
 * [Reunión 2 - Sprint 2: Retrospectiva (9/11/2021)](https://web.microsoftstream.com/video/f1e2227f-21a1-4ee6-a906-cef39f13e595)
-* [Reunión 3 - Sprint 2: Retrospectiva (9/11/2021)](https://web.microsoftstream.com/video/e018c79c-f785-4f21-b8b9-6200943dd0c1)
+* [Reunión 3 - Sprint 2: Velocidad (9/11/2021)](https://web.microsoftstream.com/video/e018c79c-f785-4f21-b8b9-6200943dd0c1)
