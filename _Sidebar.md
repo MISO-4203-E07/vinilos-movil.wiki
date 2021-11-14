@@ -13,6 +13,7 @@ Sprint 1
 Sprint 2
 
 * [Velocidad](Velocidad-Sprint-2)
+* [Estrategia de Pruebas](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Estrategia-de-Pruebas---Sprint-2)
 
 Sprint 3
 
