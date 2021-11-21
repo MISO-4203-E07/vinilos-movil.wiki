@@ -7,3 +7,12 @@
 ## Pruebas No Instrumentadas - Espresso
 
 
+### Nota de pruebas de borde
+Debido a que en el curso, no hemos tenido la explicacion tecnica de como realizar pruebas de borde en Android, No fueron aplicadas. Sin embargo como equipo tuvimos la iniciativa de trabajar las pruebas de border para los cuales se utilizaron las siguientes herramintas:
+* Hilt
+* MockServer
+* Mockito
+* Injection
+Pese a todas las alternativas que probamos no pudimos lograr el objetivo de las pruebas de borde solicitadas en la revision, pero tampoco en el materia se logra evidenciar como realizar dichas pruebas.
+Dejamos evidencia en la rama feature/Testing para la revision de dichos approach
+
