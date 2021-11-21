@@ -1,5 +1,5 @@
 # Documento
-[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_alzate253_uniandes_edu_co/EXJAn5AKDUlHjKkOZbA4IH0BSY5sZhYeGj8KJ53matGIbg?e=QofLWf)
+[Estrategia de pruebas](https://github.com/MISO-4203-E07/vinilos-movil/files/7577204/20211114.Estrategia.de.Pruebas.-Sprint.2.pdf)
 # Videos 
 ## Pruebas Instrumentadas - Manuales
 ###  [Video](https://youtu.be/mkUPy-R4RQ0)
