@@ -18,5 +18,5 @@ Debido a que en el curso, no hemos tenido la explicacion tecnica de como realiza
 * Mockito
 * Injection
 Pese a todas las alternativas que probamos no pudimos lograr el objetivo de las pruebas de borde solicitadas en la revision, pero tampoco en el materia se logra evidenciar como realizar dichas pruebas.
-Dejamos evidencia en la rama feature/Testing para la revision de dichos approach
+Dejamos evidencia en la rama [feature/Testing](https://github.com/MISO-4203-E07/vinilos-movil/tree/feature/Testing) para la revision de dichos approach
 
