@@ -8,6 +8,8 @@
 Evidencias
 ![image](https://user-images.githubusercontent.com/31944043/142779341-6fc65e1a-55d1-481a-bc36-cb0389d28bfb.png)
 ###  [Video](https://youtu.be/RdQbw3vZkgo)
+###  [Video Con Dispositivos](https://youtu.be/DaCDA81djhs)
+
 
 ### Nota de pruebas de borde
 Debido a que en el curso, no hemos tenido la explicacion tecnica de como realizar pruebas de borde en Android, No fueron aplicadas. Sin embargo como equipo tuvimos la iniciativa de trabajar las pruebas de border para los cuales se utilizaron las siguientes herramintas:
