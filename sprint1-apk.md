@@ -1,2 +1,2 @@
 # APK
-[Vinilos APP](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_alzate253_uniandes_edu_co/EVD7hwwSaaFMpbWPhscbcLkBgyz4X41VV-7BFZCUpsLEag?e=WTey9W)
+[Vinilos APP](https://github.com/MISO-4203-E07/vinilos-movil/releases/download/v1.0.0/vinilos-equipo7.apk)
