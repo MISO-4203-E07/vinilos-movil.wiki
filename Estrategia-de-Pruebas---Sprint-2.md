@@ -1,5 +1,5 @@
 # Documento
-[Estrategia de pruebas](https://github.com/MISO-4203-E07/vinilos-movil/files/7577204/20211114.Estrategia.de.Pruebas.-Sprint.2.pdf)
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/Eec107uguyhIgJsO3bT5zJcBIDqLBr9jZUEcnuqe8IagOQ?e=OZM4Bb)
 # Videos 
 ## Pruebas Instrumentadas - Manuales
 ###  [Video](https://youtu.be/mkUPy-R4RQ0)
