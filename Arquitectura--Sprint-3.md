@@ -4,8 +4,8 @@
 ## Components Models 
 ![Components Sprint 2](https://user-images.githubusercontent.com/31944043/142774843-dbafd15f-16cc-4926-91d4-4802587d9ef5.png)
 
-## Package Models (PENDING)
-![Package Sprint 2)](https://user-images.githubusercontent.com/31944043/140629071-1896aa85-b373-4ec4-a54d-fcc1aef07776.png)
+## Package Models 
+![Package Sprint 2)](https://user-images.githubusercontent.com/31944043/143370889-ad571d6c-f7be-49ff-bf5a-5e6bcf0e345d.png)
 
 ## Class Models (PENDING)
 ![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/142774684-7264fea5-d917-41e0-bfbf-d11b788a9ac1.png)
