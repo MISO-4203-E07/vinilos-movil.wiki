@@ -2,13 +2,13 @@
 ![Contexto vinilos](https://user-images.githubusercontent.com/1644662/140235864-642aee9a-a2b2-497a-ab9f-b9ca776c9ff3.jpg)
 # Functional View 
 ## Components Models 
-![Components Sprint 2](https://user-images.githubusercontent.com/31944043/142774843-dbafd15f-16cc-4926-91d4-4802587d9ef5.png)
+![Components Sprint 3](https://user-images.githubusercontent.com/31944043/143724265-8db9e426-dfc1-4189-a76d-e2b82ef4240b.png)
 
 ## Package Models 
-![Package Sprint 2)](https://user-images.githubusercontent.com/31944043/143370889-ad571d6c-f7be-49ff-bf5a-5e6bcf0e345d.png)
+![Package Sprint 3)](https://user-images.githubusercontent.com/31944043/143370889-ad571d6c-f7be-49ff-bf5a-5e6bcf0e345d.png)
 
 ## Class Models (PENDING)
-![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/142774684-7264fea5-d917-41e0-bfbf-d11b788a9ac1.png)
+![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/143724273-ad115107-e5cb-450b-a6ea-bc8f3687322d.png)
 
 # Information View
 ## Class Model
