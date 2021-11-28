@@ -1,5 +1,5 @@
 # Documento
-[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/Eec107uguyhIgJsO3bT5zJcBIDqLBr9jZUEcnuqe8IagOQ?e=OZM4Bb)
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/EcdE44S-YiFCpGQ50KOJZAYBmoPdvmQHKnO6Od6funYBvw?e=UvyKYA)
 # Videos 
 
 ## Monkey Testing - Automaticas
