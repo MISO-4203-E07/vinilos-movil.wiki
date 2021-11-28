@@ -2,7 +2,7 @@
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/Eec107uguyhIgJsO3bT5zJcBIDqLBr9jZUEcnuqe8IagOQ?e=OZM4Bb)
 # Videos 
 ## Monkey Testing - Automaticas
-### 
+### [Video](https://youtu.be/rdYqDR1-4Xw)
 
 ## Monkey Testing - Automaticas FireBase
 ### Configuracion
