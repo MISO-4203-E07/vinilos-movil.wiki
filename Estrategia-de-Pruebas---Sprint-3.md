@@ -9,15 +9,17 @@
 ![Configuration](https://user-images.githubusercontent.com/31944043/143724107-ca5c9450-c760-447d-98b7-c0e95d51d91a.png)
 ### Resultado
 ![Resultado](https://user-images.githubusercontent.com/31944043/143724123-b07376c2-115b-4fbe-9a3c-91a1fb09c8f8.png)
-# Videos 
-## Pruebas Instrumentadas - Manuales
-###  [Video](https://youtu.be/mkUPy-R4RQ0)
 
-## Pruebas No Instrumentadas - Espresso
-Evidencias
+
+# Videos 
+## Pruebas Instrumentadas - Manuales TODO
+###  [Video]()
+
+## Pruebas No Instrumentadas - Espresso TODO
+Evidencias TODO
 ![image](https://user-images.githubusercontent.com/31944043/142779341-6fc65e1a-55d1-481a-bc36-cb0389d28bfb.png)
-###  [Video](https://youtu.be/RdQbw3vZkgo)
-###  [Video Con Dispositivos](https://youtu.be/DaCDA81djhs)
+###  [Video]()
+###  [Video Con Dispositivos]()
 
 
 ### Nota de pruebas de borde
