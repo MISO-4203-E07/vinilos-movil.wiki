@@ -1,7 +1,13 @@
 # Documento
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/Eec107uguyhIgJsO3bT5zJcBIDqLBr9jZUEcnuqe8IagOQ?e=OZM4Bb)
 # Videos 
+
 ## Monkey Testing - Automaticas
+### Comando
+<code>
+adb.exe shell monkey -p co.edu.uniandes.vinilos -v 10000 --pct-touch 70% --pct-nav 10% --pct-syskeys 5% --pct-trackball 5% --pct-motion 10%
+</code>
+
 ### [Video](https://youtu.be/rdYqDR1-4Xw)
 
 ## Monkey Testing - Automaticas FireBase
