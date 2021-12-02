@@ -94,3 +94,79 @@ _Network_-> En cuanto al uso de red, se observan las peticiones al servicio al i
 ![Samsung_A20_Energy](https://user-images.githubusercontent.com/54548688/144364704-a3452004-faa8-43ca-9655-34013d185064.PNG)
 
 _Energy_-> Finalmente, para el consumo de energía se observan algunos picos altos de consumo que llegan a niveles medium. Al inicio de la aplicación y en interacciones con el usuario se genera un consumo adicional de energía que sobrepasa los niveles ‘light’. Como se dijo anteriormente, el consumo de energía también varía de dispositivo en dispositivo por las características específicas de cada uno. 
+
+
+## Micro Optimizaciones 
+Para las microoptimizaciones se realizaron cambios en el código para incorporar el manejo de estructuras de caché como HashMap, también el uso de Shared Preferences y las recomendaciones de Lint en el análisis estático de código. Estas se presentan a continuación: 
+
+* caché manager 
+
+![cachemanager](https://user-images.githubusercontent.com/54548688/144366503-dad8eeb4-919d-4358-bc59-1f1efd0a4a73.PNG)
+Se observa la implementación de estructuras con el uso de HashMap, para el almacenamiento en memoria de los performers y albums. 
+
+![2](https://user-images.githubusercontent.com/54548688/144366851-25239c55-47a2-4359-a2fe-744fb9742095.PNG)
+Así de esta manera, la primera vez si no encuentra registro en estas estructuras, realiza la petición respectiva a través del consumo del servicio, lo almacena en este hashMap para su uso posterior, con esto evita realizar de nuevo el request al servicio y se procesa más rápido la información. 
+
+* SharedPreferences 
+
+![3](https://user-images.githubusercontent.com/54548688/144367059-7d04f41a-f14b-4fcc-b555-9657ff58d1ed.PNG)
+Se utiliza para almacenar la información de los coleccionistas en estructuras llave/valor. 
+
+![4](https://user-images.githubusercontent.com/54548688/144367187-66fa2162-4130-4c37-b131-5e6b843796b0.PNG)
+Con esto, de manera similar a las estructuras de caché, al principio, si no encuentra información almacenada en los SharedPreferences, realiza la respectiva petición al servicio, una vez retorne el resultado, lo almacena en las preferencias para su consulta posterior. La diferencia con las estructuras de caché utilizadas anteriormente, es que estás persisten en la app, es decir, almacenan estos datos en disco. 
+
+* Análisis estático con Lint 
+
+Se presentan los resultados de la inspección de código realizada al proyecto Vinilos, antes de realizar las microoptimizaciones. Los resultados se presentan a continuación: 
+
+![5](https://user-images.githubusercontent.com/54548688/144367462-910a0df2-744b-4783-be88-c3eb0290f49e.PNG)
+Se puede evidenciar 32 warnings para la parte de Performance, agrupadas en 2 grupos de la siguiente forma: 
+
+* Invalidating All RecyclerView Data
+
+![6](https://user-images.githubusercontent.com/54548688/144367650-fc7a3d10-9755-437e-aceb-a4e5e98831b5.PNG)
+Donde nos indica que el NotifyDataSetChange() no es la forma más eficiente de notificar cambios de eventos en los items del adaptador. 
+
+* Unused resources 
+
+![Colors](https://user-images.githubusercontent.com/54548688/144367781-237d1d00-4c9a-403e-9853-6f3e8e0cd044.PNG)
+En el archivo colores.xml existen referencias de colores que no son utilizadas. 
+
+![Dimens](https://user-images.githubusercontent.com/54548688/144367868-c094d2df-ca45-49c2-94d3-a3e9ffb2b54c.PNG)
+En el archivo dimens.xml existen referencias de dimensiones que no son utilizadas. 
+
+![Ic_launcher](https://user-images.githubusercontent.com/54548688/144367974-fb2376e9-6b08-4df9-95c5-be25adc5da38.PNG)
+
+También se tienen archivos de imágenes que no son utilizadas por la aplicación. 
+
+![Strings](https://user-images.githubusercontent.com/54548688/144368047-8e238c1e-0396-48fd-8b7c-7d2d3c7d0a26.PNG)
+
+En el archivo strings.xml existen referencias de textos que no son utilizadas. 
+
+![Themes](https://user-images.githubusercontent.com/54548688/144368115-a0580d76-ba32-48df-9114-cc10dc9e2b2d.PNG)
+En el archivo themes.xml existen referencias de temas que no son utilizadas. 
+
+Con los resultados anteriores se realiza un refactor de estos hallazgos, con el fin de realizar estas mejoras, eliminando recursos no usados. Al final se realiza de nuevo el análisis con Lint, obteniendo estos resultados: 
+
+![FinalResult](https://user-images.githubusercontent.com/54548688/144368285-c4aa2a6c-eea5-4fcb-9d28-a447cce35e07.PNG)
+
+Como se puede observar, ya no se tienen hallazgos en la parte de Performance de la aplicación. Es decir, ya no se tienen errores ni warnings. 
+
+## Perfilamiento de la app después de aplicar microoptimizaciones y manejo de caché y SharedPrefences 
+
+* Dispositivo Xiaomi Mi 10 
+
+![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144368765-98837d4f-080e-4b2c-81fa-c2f996cde57b.PNG)
+_Profiler general_ -> En cuanto a uso de CPU se observa que no sobrepasa el 20% en los picos de procesamiento, de resto se mantiene por debajo del 10%. En el uso de memoria RAM se observan ciertas variaciones debido a que como se implementan estructuras de caché realiza más operaciones de escritura y lectura en memoria. El uso de red para las peticiones al servicio se realizan tan solo la primera vez en ciertos escenarios debido a la interación del usuario con la aplicación, una vez se tengan datos del detalle de albumes y coleccionistas, por ejemplo, no se vuelve a realizar el request. Finalmente, en cuanto a energía genera picos de consumo (nivel medium) al momento del arranque de la aplicación, y una vez se inicia la primera actividad se mantiene en niveles bajos ‘light’. 
+
+![Xiaomi_Mi_10_Cpu](https://user-images.githubusercontent.com/54548688/144368892-dac24fe1-f048-4e9c-89c3-4006a0abdda4.PNG)
+_CPU_ -> Como se puede observar para este dispositivo los picos de CPU más altos llegan cerca del 15% destinados a la app. Lo demás son procesos del sistema operativo, se puede evidenciar la cantidad de Threads: 44. Lo cual comparados al release anterior de la app, disminuye el procesamiento de CPU 
+
+![Xiaomi_Mi_10_Ram](https://user-images.githubusercontent.com/54548688/144368993-1ced58b9-8289-48cc-b7c6-dc50e31b42b6.PNG)
+_Memoria RAM_ -> La memoria inicia con niveles cerca de los 60Mb, llegando a su máximo de 190Mb, donde se observa que ha aumentado su uso por el hecho de utilizar caché para persistir los datos localmente mientras la app está en uso. 
+
+![Xiaomi_Mi_10_Network](https://user-images.githubusercontent.com/54548688/144369106-ca6c6952-0c09-41b1-8707-aadbdbaceec8.PNG)
+_Network_ -> Se observan que las peticiones al servicio son menos frecuentes al momento de interactuar con la app ya que al inicio de la app muestra los artistas, los cuales son consultados directamente en el api rest. Se generan picos de conexiones con el servicio cuando el usuario navega en la aplicación, para consultar la información la primera vez tanto para cargar los albumes, artistas y coleccionistas. Después de la primera conexión, almacena algunos datos en caché y SharedPreferences por lo que se nota más fluidez en la app. SIn embargo, realiza request para la carga del listado de albumes y colecciones, para el detalle si los almacena en caché. Conexiones: 1 
+
+![Xiaomi_Mi_10_Energy](https://user-images.githubusercontent.com/54548688/144369185-a2aba669-56aa-4449-b900-289d5faa532b.PNG)
+Energy -> Finalmente, para el consumo de energía se observan algunos picos de consumo que llegan a niveles medium pero solamente al inicio de la aplicación. De resto en la navegación e interacciones con el usuario se genera un consumo bajo con niveles ‘light’.  
