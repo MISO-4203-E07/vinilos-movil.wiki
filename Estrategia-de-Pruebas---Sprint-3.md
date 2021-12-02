@@ -78,3 +78,19 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 
 ![Samsung_A20_Profiler](https://user-images.githubusercontent.com/54548688/144363339-9f6d5ed0-5a70-424b-9bbc-99f70d646fc4.PNG)
 _Profiler general_-> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 40%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente una vez se navega dentro de la aplicación. El uso de red para las peticiones al servicio se realizan debido a la interación del usuario y el consumo de energía que se mantiene en niveles bajos con algunos picos que llegan a un nivel medium. 
+
+![Samsung_A20_Cpu](https://user-images.githubusercontent.com/54548688/144364037-a07b1ccb-0586-47a2-ab2c-3d944956dd2f.PNG)
+
+_CPU_-> Como se puede observar para este dispositivo los picos de CPU más altos llegan cerca del 25% destinados a la app. Lo demás son procesos del sistema operativo, se puede evidenciar la cantidad de Threads: 47 
+
+![Samsung_A20_Ram](https://user-images.githubusercontent.com/54548688/144364301-0e17c194-aa24-4754-8fd6-d7fbbcb61120.PNG)
+
+_Memoria RAM_-> El uso de memoria RAM se inicia con niveles de los 40Mb, llegando a su máximo de 160Mb, donde se observa que en el cambio de actividad se incrementa el uso de memoria. En la gráfica se observa la cantidad de ram que ocupa el código, el stack, Java, gráficos, entre otros. Para este dispositivo se observa que el mayor consumo está en la parte Native y others. 
+
+![Samsung_A20_Network](https://user-images.githubusercontent.com/54548688/144364369-b5973050-a7dc-45d9-b6eb-1d80fab45b84.PNG)
+
+_Network_-> En cuanto al uso de red, se observan las peticiones al servicio al inicio de la app ya que en su actividad de inicio muestra los artistas, los cuales son consultados directamente en el api rest. Se generan picos en las interacciones del usuario con la aplicación, sobretodo en los cambios de actividad, debido a que en ese momento sólo se utilizaba un esquema “Network only”, por tanto para cargar los albumes, artistas y coleccionistas siempre hace el llamado al service. Conexiones: 1  
+
+![Samsung_A20_Energy](https://user-images.githubusercontent.com/54548688/144364704-a3452004-faa8-43ca-9655-34013d185064.PNG)
+
+_Energy_-> Finalmente, para el consumo de energía se observan algunos picos altos de consumo que llegan a niveles medium. Al inicio de la aplicación y en interacciones con el usuario se genera un consumo adicional de energía que sobrepasa los niveles ‘light’. Como se dijo anteriormente, el consumo de energía también varía de dispositivo en dispositivo por las características específicas de cada uno. 
