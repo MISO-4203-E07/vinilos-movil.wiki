@@ -21,6 +21,10 @@ Sprint 3
 * [Velocidad](Velocidad-Sprint-3)
 * [Estrategia de Pruebas](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Estrategia-de-Pruebas---Sprint-3)
 * [APK](https://github.com/MISO-4203-E07/vinilos-movil/wiki/sprint3-apk)
+* [Micro-optimizaciones]
+* [optimizaciones]
+* [Resultado y Analisis de pruebas]
+* [Analisis de accesbilidad]
 
 Otros
 * [Reuniones](Reuniones)
