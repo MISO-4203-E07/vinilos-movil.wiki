@@ -20,7 +20,7 @@ adb.exe shell monkey -p co.edu.uniandes.vinilos -v 10000 --pct-touch 70% --pct-n
 
 ## Explicación resultados
 
-Como se evidencia en el video , podemos ver que los eventos de **TOUCH ** son aquellos que mas nos permiten navegabilidad sobre la aplicación apoyándose de igual manera de los **SYSKEYS ** y de esta manera recorrer la aplicación. Sin embargo algunos eventos tales como  **MOTION  ** y **NAV **no ayudan mucho puesto que acceden a funcionalidades tales como notificaciones y hace que algunos eventos tales como **TOUCH **  se desperdicien.
+Como se evidencia en el video, podemos ver que los eventos de **TOUCH** son aquellos que mas nos permiten navegabilidad sobre la aplicación apoyándose de igual manera de los **SYSKEYS** y de esta manera recorrer la aplicación. Sin embargo algunos eventos tales como  **MOTION** y **NAV**no ayudan mucho puesto que acceden a funcionalidades tales como notificaciones y hace que algunos eventos tales como **TOUCH**  se desperdicien.
 
 El resultado de los Monkey indica que no se genera errores o exception checked las cuales detengan la ejecución de la aplicación.
 
