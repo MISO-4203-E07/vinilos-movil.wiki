@@ -33,3 +33,9 @@ _Se recomendaría ejecutar mas iteraciones con la misma configuración pero sobr
 ![Configuration](https://user-images.githubusercontent.com/31944043/143724107-ca5c9450-c760-447d-98b7-c0e95d51d91a.png)
 ## Resultado
 ![Resultado](https://user-images.githubusercontent.com/31944043/143724123-b07376c2-115b-4fbe-9a3c-91a1fb09c8f8.png)
+## Resultado Detallado
+![image](https://user-images.githubusercontent.com/31944043/144534569-1bb5b845-eac3-4029-85c3-c0a065077df6.png)
+## Analisis
+Aun que Firebase tiene grandes capacidades, por conocimientos tecnicos dados en el CodeLab solo manejamos las pruebas de
+
+
