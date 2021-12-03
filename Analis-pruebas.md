@@ -27,3 +27,9 @@ El resultado de los Monkey indica que no se genera errores o exception checked l
 ![image](https://user-images.githubusercontent.com/31944043/144532602-639fba0e-1469-4772-97ef-ab0cd3193d3d.png)
 
 _Se recomendaría ejecutar mas iteraciones con la misma configuración pero sobre diferentes componentes abiertos antes de su ejecución_
+
+# Monkey Testing - Automaticas FireBase
+## Configuracion
+![Configuration](https://user-images.githubusercontent.com/31944043/143724107-ca5c9450-c760-447d-98b7-c0e95d51d91a.png)
+## Resultado
+![Resultado](https://user-images.githubusercontent.com/31944043/143724123-b07376c2-115b-4fbe-9a3c-91a1fb09c8f8.png)
