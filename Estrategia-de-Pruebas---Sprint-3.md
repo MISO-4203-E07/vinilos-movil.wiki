@@ -2,19 +2,9 @@
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_alzate253_uniandes_edu_co/EcdE44S-YiFCpGQ50KOJZAYBmoPdvmQHKnO6Od6funYBvw?e=UvyKYA)
 # Videos 
 
-## Monkey Testing - Automaticas
-### Comando
-<code>
-adb.exe shell monkey -p co.edu.uniandes.vinilos -v 10000 --pct-touch 70% --pct-nav 10% --pct-syskeys 5% --pct-trackball 5% --pct-motion 10%
-</code>
+# Expliación Monkyes
+[Link](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Analis-pruebas)
 
-### [Video](https://youtu.be/rdYqDR1-4Xw)
-
-## Monkey Testing - Automaticas FireBase
-### Configuracion
-![Configuration](https://user-images.githubusercontent.com/31944043/143724107-ca5c9450-c760-447d-98b7-c0e95d51d91a.png)
-### Resultado
-![Resultado](https://user-images.githubusercontent.com/31944043/143724123-b07376c2-115b-4fbe-9a3c-91a1fb09c8f8.png)
 
 
 # Videos 
