@@ -20,6 +20,7 @@ _Network_ -> En cuanto al uso de red, se observan picos en las interacciones del
 _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene picos altos de consumo y no sobrepasa los niveles ‘light’.
 
 * Xiaomi Mi 10 (Api 30 )
+
 [Video recording profiler]( https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Profiler_Video.mp4?csf=1&web=1&e=0qpOQr )
 
 ![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144362255-b6412ad9-2e2b-424b-9be6-ddf52f103885.PNG)
