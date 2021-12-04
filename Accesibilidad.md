@@ -2,7 +2,7 @@
 # Análisis de accesibilidad
 
 Para nuestro análisis de accesibilidad  se aplicaron los escaneos con las siguientes herramientas : 
-* Accessibility Scanner
+* [Accessibility Scanner](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Accesibilidad#accessibility-scanner---resultados)
 * [TalkBack](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Accesibilidad#lint----resultados)
 * [Lint](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Accesibilidad#lint----resultados) 
 
