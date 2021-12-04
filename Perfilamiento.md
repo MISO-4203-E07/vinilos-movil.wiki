@@ -41,7 +41,7 @@ _Network_ -> En cuanto al uso de red, se observan las peticiones al servicio al 
 ![Xiaomi_Mi_10_Energy](https://user-images.githubusercontent.com/54548688/144362665-d19376fe-ef39-4e19-b130-14f60f1b7706.PNG)
 _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene picos altos de consumo. Únicamente al inicio de la aplicación y no sobrepasa los niveles ‘light’. Como se dijo anteriormente, el consumo de energía también varía de dispositivo en dispositivo por las características específicas de cada uno. 
 
-## Samsung A (Api 27)
+## Samsung A20 (Api 27)
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Profiler_Video.mp4?csf=1&web=1&e=u27RMh)
 
