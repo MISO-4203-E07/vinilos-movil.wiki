@@ -13,6 +13,24 @@ Para nuestro análisis de accesibilidad  se aplicaron los escaneos con las sigui
 
 
 
+# Lint  - Resultados 
+Aunque en el escaneo de Lint no nos arrojo resultados de accesbilidad 
+<br>
+
+![image](https://user-images.githubusercontent.com/31944043/144695986-844b87c9-e44d-40f8-9b92-6b3a069c8c9f.png)
+
+Tomamos la desicion de usar la herramienta Design del IDE e iterar en cada uno de las view que teniamos  y de esta manera tener una mejor accesibilidad en un nivel mas detallado en cada view. Ejemplo de  las sugerencias dadas por la herramienta Design.
+
+![image](https://user-images.githubusercontent.com/31944043/144696018-ed1f4e6c-d6d5-4095-b7b6-5e187c828f95.png)
+<br>
+
+Aunque seria extenso el informe ingresando en cada view y dejando evidencia de eso, si dejamos evidencia en el siguiente video de los hallazgos realizados : [Link](https://youtu.be/wkBPgtCD8m4) 
+Como se puede evidenciar en el video, la mayor parte de los hallazgos tambien hacen alusion al mismo escaneo realizado por otras herramientas. Contraste, focus y labels.
+
+## Solución
+La solución aplicada  se realizo siguiento los auto fix que tiene el IDE, estos resultados se pueden evidenciar en la siguiente rama
+**feature/accessibility**
+
 
 
 # Accessibility Scanner - Resultados
