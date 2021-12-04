@@ -3,7 +3,7 @@
 
 Para nuestro análisis de accesibilidad  se aplicaron los escaneos con las siguientes herramientas : 
 * Accessibility Scanner
-* TalkBack 
+* [TalkBack](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Accesibilidad#lint----resultados)
 * [Lint](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Accesibilidad#lint----resultados) 
 
 
