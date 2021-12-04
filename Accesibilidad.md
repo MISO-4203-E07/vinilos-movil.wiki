@@ -32,7 +32,7 @@ La solución aplicada  se realizo siguiento los auto fix que tiene el IDE, estos
 **feature/accessibility**
 
 ## Observaciones
-Aun que se apliquen las correciones tanto Lint como Accessibility Scanner no detectan dichas soluciones
+Aun que se apliquen las correciones, Accessibility Scanner no detectan dichas soluciones
 Dejamos un bug abierto haciendo referencia al bug levantado por la comunidad en su repositorio
 
 [https://github.com/MISO-4203-E07/vinilos-movil/issues/45](https://github.com/MISO-4203-E07/vinilos-movil/issues/45)
