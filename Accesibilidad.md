@@ -85,6 +85,6 @@ Y en el siguiente escaneo general de la aplicación:
 ### Collecionistas
 ![image](https://user-images.githubusercontent.com/31944043/144697416-c17250b1-9873-4887-99a5-6942e0a0a143.png)
 ### Video - Resultado Solucion
-
+[Video](https://youtu.be/h8O0iNy_9AM)
 
 
