@@ -23,7 +23,7 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 
 [Video recording profiler]( https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Profiler_Video.mp4?csf=1&web=1&e=0qpOQr )
 
-[screenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=4P5aWD)
+[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=4P5aWD)
 
 ![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144362255-b6412ad9-2e2b-424b-9be6-ddf52f103885.PNG)
 _Profiler general_ -> El uso de procesamiento en CPU presenta algunos picos que no sobrepasan el 20%, esto se debe a que el dispositivo tiene mejores recursos que el anterior por tanto el uso de cpu es más óptimo. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos con ciertos picos no significativos. 
@@ -45,7 +45,7 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Profiler_Video.mp4?csf=1&web=1&e=u27RMh)
 
-[screenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Screenrecord.mp4?csf=1&web=1&e=E87CZN)
+[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Screenrecord.mp4?csf=1&web=1&e=E87CZN)
 
 ![Samsung_A20_Profiler](https://user-images.githubusercontent.com/54548688/144363339-9f6d5ed0-5a70-424b-9bbc-99f70d646fc4.PNG)
 _Profiler general_-> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 40%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente una vez se navega dentro de la aplicación. El uso de red para las peticiones al servicio se realizan debido a la interación del usuario y el consumo de energía que se mantiene en niveles bajos con algunos picos que llegan a un nivel medium. 
@@ -72,7 +72,7 @@ _Energy_-> Finalmente, para el consumo de energía se observan algunos picos alt
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Profiler_Video.mp4?csf=1&web=1&e=s9moR1)
 
-[screenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=lIoGfi)
+[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=lIoGfi)
 
 ![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144368765-98837d4f-080e-4b2c-81fa-c2f996cde57b.PNG)
 _Profiler general_ -> En cuanto a uso de CPU se observa que no sobrepasa el 20% en los picos de procesamiento, de resto se mantiene por debajo del 10%. En el uso de memoria RAM se observan ciertas variaciones debido a que como se implementan estructuras de caché realiza más operaciones de escritura y lectura en memoria. El uso de red para las peticiones al servicio se realizan tan solo la primera vez en ciertos escenarios debido a la interación del usuario con la aplicación, una vez se tengan datos del detalle de albumes y coleccionistas, por ejemplo, no se vuelve a realizar el request. Finalmente, en cuanto a energía genera picos de consumo (nivel medium) al momento del arranque de la aplicación, y una vez se inicia la primera actividad se mantiene en niveles bajos ‘light’. 
