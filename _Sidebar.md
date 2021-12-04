@@ -20,11 +20,13 @@ Sprint 3
 * [Arquitectura](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Arquitectura--Sprint-3)
 * [Velocidad](Velocidad-Sprint-3)
 * [Estrategia de Pruebas](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Estrategia-de-Pruebas---Sprint-3)
-* [APK](https://github.com/MISO-4203-E07/vinilos-movil/wiki/sprint3-apk)
 * [Micro-optimizaciones](micro-optimizaciones)
 * [Optimizaciones](optimizaciones)
-* [Resultado y Analisis de pruebas](analis-pruebas)
-* [Analisis de accesibilidad](accesibilidad)
+* [Buenas prácticas para evitar ANRs](pract-anrs)
+* [Buenas prácticas para consumo de memoria](pract-memory)
+* [Perfilamiento](perfilamiento)
+* [Resultado y Análisis de pruebas](analis-pruebas)
+* [Análisis de accesibilidad](accesibilidad)
 
 Otros
 * [Reuniones](Reuniones)
