@@ -92,7 +92,8 @@ Energy -> Finalmente, para el consumo de energía se observan algunos picos de c
 
 * Cuadro comparativo 
 
-| Perfilamiento | CPU | RAM | NETWORK | ENERGY | 
+| - | - | - | - | - |
+| - | CPU | RAM | NETWORK | ENERGY | 
 | Pixel A3 (API 30) | - | - | - | - |
 | Xiamoi Mi 10 (API 30) | - | - | - | - |
 | Samsung A20 (API 27) | - | - | - | - | 
