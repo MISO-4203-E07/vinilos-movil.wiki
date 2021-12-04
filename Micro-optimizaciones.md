@@ -1,4 +1,4 @@
-## Microoptimizaciones
+## Micro-optimizaciones
 
 * Análisis estático con Lint 
 
