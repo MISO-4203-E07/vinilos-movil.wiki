@@ -31,6 +31,14 @@ Como se puede evidenciar en el video, la mayor parte de los hallazgos tambien ha
 La solución aplicada  se realizo siguiento los auto fix que tiene el IDE, estos resultados se pueden evidenciar en la siguiente rama
 **feature/accessibility**
 
+## Observaciones
+Aun que se apliquen las correciones tanto Lint como Accessibility Scanner no detectan dichas soluciones
+Dejamos un bug abierto haciendo referencia al bug levantado por la comunidad en su repositorio
+
+[https://github.com/MISO-4203-E07/vinilos-movil/issues/45](https://github.com/MISO-4203-E07/vinilos-movil/issues/45)
+
+[https://github.com/material-components/material-components-android/issues/1040](https://github.com/material-components/material-components-android/issues/1040)
+
 
 
 # Accessibility Scanner - Resultados
