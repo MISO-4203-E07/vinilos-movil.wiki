@@ -92,4 +92,10 @@ Energy -> Finalmente, para el consumo de energía se observan algunos picos de c
 
 * Cuadro comparativo 
 
-| - | - | - | - | - | - |
+| - | - | - | - | - | 
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - | 
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
