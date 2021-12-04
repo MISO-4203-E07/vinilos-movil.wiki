@@ -1,5 +1,5 @@
 Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 1) en los siguientes dispositivos con los siguientes resultados:
-* Pixel
+* Pixel 3 (API 30)
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Pixel_3_API_30_Profiler_Video.mp4?csf=1&web=1&e=sJsdTl)
 
