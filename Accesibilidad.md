@@ -69,4 +69,8 @@ Y en el siguiente escaneo general de la aplicación:
 ![image](https://user-images.githubusercontent.com/31944043/144695496-f45c10bf-20bb-4abd-8079-8f9fb79f4d7a.png)
 ![image](https://user-images.githubusercontent.com/31944043/144695507-e310a9ff-ca66-48cf-89e0-b1bdc01427cc.png)
 ![image](https://user-images.githubusercontent.com/31944043/144695525-2b387021-572d-4052-a517-b7e68957a4ee.png)
+### Collecionistas
+![image](https://user-images.githubusercontent.com/31944043/144697416-c17250b1-9873-4887-99a5-6942e0a0a143.png)
+
+
 
