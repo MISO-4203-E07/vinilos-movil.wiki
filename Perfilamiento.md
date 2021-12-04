@@ -1,7 +1,7 @@
 Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 1) en los siguientes dispositivos con los siguientes resultados:
 * Pixel
 
-![Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Pixel_3_API_30_Profiler_Video.mp4?csf=1&web=1&e=sJsdTl)
+[Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Pixel_3_API_30_Profiler_Video.mp4?csf=1&web=1&e=sJsdTl)
 
 ![Pixel_3_API_30_Profiler](https://user-images.githubusercontent.com/54548688/144361350-be8d9eeb-97ed-43d7-932f-0e866411d0c9.PNG)
 
