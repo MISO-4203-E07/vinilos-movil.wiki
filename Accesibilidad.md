@@ -10,8 +10,13 @@ Para nuestro análisis de accesibilidad  se aplicaron los escaneos con las sigui
 
 
 
+# Talkback - Resultados
+Aun que se tuvo desde el principio la buena practica de usar la descripcion para cada uno de los accionables de la aplicacion, existieron algunos los cuales si se tuvieron que ajustar.
 
+## Solución
+Se ajustaron la mayoria de campos sin descripcion y se subieron los cambios en **feature/accessibility** para ver la navegacion por favor ver el video
 
+[Video](https://youtu.be/4r__hIu91P8)
 
 # Lint  - Resultados 
 Aunque en el escaneo de Lint no nos arrojo resultados de accesbilidad 
@@ -51,7 +56,7 @@ Dicha solución puede verse en la siguiente rama:
 
 Y en el siguiente escaneo general de la aplicación:
 
-## Imagenes
+## Imagenes - Previas
 ### Detalle artista
 ![image](https://user-images.githubusercontent.com/31944043/144695268-60145540-54e0-47c5-81c0-54c0ba759d27.png)
 ### Listado Artista
@@ -79,6 +84,7 @@ Y en el siguiente escaneo general de la aplicación:
 ![image](https://user-images.githubusercontent.com/31944043/144695525-2b387021-572d-4052-a517-b7e68957a4ee.png)
 ### Collecionistas
 ![image](https://user-images.githubusercontent.com/31944043/144697416-c17250b1-9873-4887-99a5-6942e0a0a143.png)
+### Video - Resultado Solucion
 
 
 
