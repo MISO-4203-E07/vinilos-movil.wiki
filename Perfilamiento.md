@@ -88,3 +88,8 @@ _Network_ -> Se observan que las peticiones al servicio son menos frecuentes al 
 
 ![Xiaomi_Mi_10_Energy](https://user-images.githubusercontent.com/54548688/144369185-a2aba669-56aa-4449-b900-289d5faa532b.PNG)
 Energy -> Finalmente, para el consumo de energía se observan algunos picos de consumo que llegan a niveles medium pero solamente al inicio de la aplicación. De resto en la navegación e interacciones con el usuario se genera un consumo bajo con niveles ‘light’.  
+
+
+* Cuadro comparativo 
+
+| - | - | - | - | - | - |
