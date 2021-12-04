@@ -44,6 +44,7 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 ## Samsung A (Api 27)
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Profiler_Video.mp4?csf=1&web=1&e=u27RMh)
+
 [screenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Screenrecord.mp4?csf=1&web=1&e=E87CZN)
 
 ![Samsung_A20_Profiler](https://user-images.githubusercontent.com/54548688/144363339-9f6d5ed0-5a70-424b-9bbc-99f70d646fc4.PNG)
@@ -70,6 +71,7 @@ _Energy_-> Finalmente, para el consumo de energía se observan algunos picos alt
 * Dispositivo Xiaomi Mi 10
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Profiler_Video.mp4?csf=1&web=1&e=s9moR1)
+
 [screenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=lIoGfi)
 
 ![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144368765-98837d4f-080e-4b2c-81fa-c2f996cde57b.PNG)
