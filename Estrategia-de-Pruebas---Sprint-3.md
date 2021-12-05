@@ -8,8 +8,8 @@
 
 
 # Videos 
-## Pruebas Instrumentadas - Manuales TODO
-###  [Video]()
+## Pruebas Instrumentadas - Manuales 
+###  [Video](https://youtu.be/2UJI2d-Zv-o)
 
 ## Pruebas No Instrumentadas - Espresso 
 Evidencias 
