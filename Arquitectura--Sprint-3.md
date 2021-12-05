@@ -8,7 +8,7 @@
 ![Package Sprint 3)](https://user-images.githubusercontent.com/31944043/143370889-ad571d6c-f7be-49ff-bf5a-5e6bcf0e345d.png)
 
 ## Class Models
-![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/78674835/143789251-fea6c835-e6b1-4933-af9e-75ff5a55d9cf.png)
+![Modelo General-Vista Funcional drawio](https://user-images.githubusercontent.com/31944043/144756849-decade33-57d8-40b9-adab-6c8a48cce093.png)
 
 
 
