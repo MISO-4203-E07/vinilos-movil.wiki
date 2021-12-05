@@ -1,4 +1,10 @@
-
+# Practicas utilizadas
+Dado el resultados de las herramientas utilizadas se hicieron uso de las siguientes practicas en base a cada una de las  sugerencias dadas y evaluadas:
+1. Utilizar un content description para cada elemento utilizado en la aplicación, el resultado de esta practica puede ser visto en el video de talkback  donde todos los elementos cuantan con una descripcion adecuada.
+2. Hacer uso de constrastes adecuados y tema correcto; Esta practica se puede evidenciar en el analisis realizado por Accessibility  Scanner
+3. Implementar focus y objetos cliqueables ; La practia se implementa en base a las sugerencias dadas por Lint.
+# Observaciones
+Aunque se presento un bug el cual se reporto mas adelante con respecto al contraste de los TextLayout y que la herramienta sigue detectando despues de la solucion, esta fue validad y aplicada con [https://contrast-ratio.com/]( https://contrast-ratio.com/)
 # Análisis de accesibilidad
 
 Para nuestro análisis de accesibilidad  se aplicaron los escaneos con las siguientes herramientas : 
