@@ -36,6 +36,6 @@ _Se recomendaría ejecutar mas iteraciones con la misma configuración pero sobr
 ## Resultado Detallado
 ![image](https://user-images.githubusercontent.com/31944043/144534569-1bb5b845-eac3-4029-85c3-c0a065077df6.png)
 ## Analisis
-Aun que Firebase tiene grandes capacidades, por conocimientos tecnicos dados en el CodeLab solo manejamos las pruebas de
+Aun que Firebase tiene grandes capacidades, por conocimientos tecnicos dados en el CodeLab solo manejamos las pruebas de la capa gratutita la cual aplica acciones como monkey dentro del scope de la aplicacion, hubiese sido mas interesante poder ver mas opciones de FireBase
 
 
