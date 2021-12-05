@@ -15,8 +15,8 @@
 Evidencias 
 ![image](https://user-images.githubusercontent.com/31944043/144755784-dca22128-b438-44b3-a7f2-d5cbebf9f109.png)
 Se levantan dos bugs para API 21
-1. 
-2.
+1. [https://github.com/MISO-4203-E07/vinilos-movil/issues/51](https://github.com/MISO-4203-E07/vinilos-movil/issues/51)
+2. [https://github.com/MISO-4203-E07/vinilos-movil/issues/50](https://github.com/MISO-4203-E07/vinilos-movil/issues/50)
 ###  [Video](https://youtu.be/tW24z5mE9QQ)
 
 
