@@ -11,11 +11,14 @@
 ## Pruebas Instrumentadas - Manuales TODO
 ###  [Video]()
 
-## Pruebas No Instrumentadas - Espresso TODO
-Evidencias TODO
-![image](https://user-images.githubusercontent.com/31944043/142779341-6fc65e1a-55d1-481a-bc36-cb0389d28bfb.png)
-###  [Video]()
-###  [Video Con Dispositivos]()
+## Pruebas No Instrumentadas - Espresso 
+Evidencias 
+![image](https://user-images.githubusercontent.com/31944043/144755784-dca22128-b438-44b3-a7f2-d5cbebf9f109.png)
+Se levantan dos bugs para API 21
+1. 
+2.
+###  [Video](https://youtu.be/tW24z5mE9QQ)
+
 
 
 ### Nota de pruebas de borde
