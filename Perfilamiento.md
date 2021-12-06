@@ -3,7 +3,7 @@ Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Pixel_2_API_28.mp4?csf=1&web=1&e=1BuX8G)
 
-![Pixel_2_API_28_Profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Pixel_2_API_28.mp4?csf=1&web=1&e=oeYYQf)
+![Pixel_2_API_28_Profiler](https://user-images.githubusercontent.com/54548688/144786412-c29848e5-1d0a-4f8f-ba59-45b5a5935aa7.PNG)
 
 _Profiler general_ -> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 50%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos. 
 
