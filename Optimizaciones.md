@@ -1,21 +1,24 @@
-Para las optimizaciones se realizaron cambios en el código para incorporar el manejo de estructuras de caché como HashMap, también el uso de Shared Preferences para persistir información y obtener datos directamente de disco aún después de cerrar la aplicación. Estas se presentan a continuación: 
+Para este sprint se realizaron las mismas optimizaciones en el código para incorporar el manejo de estructuras de caché con HashMap, para almacenar la información de los coleccionistas al momento de ver el detalle de ellos. Estos cambios se presentan a continuación: 
 
 * Caché Manager 
 
-![cachemanager](https://user-images.githubusercontent.com/54548688/144366503-dad8eeb4-919d-4358-bc59-1f1efd0a4a73.PNG)
+![cachemanager]()
 
-Se observa la implementación de estructuras con el uso de HashMap, para el almacenamiento en memoria de los performers y albums. 
+Se observa la implementación de estructuras con el uso de HashMap, para el almacenamiento en memoria de los performers, albums y collectors. 
 
 ![2](https://user-images.githubusercontent.com/54548688/144366851-25239c55-47a2-4359-a2fe-744fb9742095.PNG)
+
+Se decide almacenar datos sólo cuando entra al detalle de cada uno, ya que esta información no cambia constantemente mientras que el listado total puede que se agreguen albumes, performers o collectors por otros usuarios. Lo cual es necesario mantener actualizada esta información, por tanto para los listados realiza peticiones a la red.
 
 Así de esta manera, la primera vez si no encuentra registro en estas estructuras, realiza la petición respectiva a través del consumo del servicio, lo almacena en este hashMap para su uso posterior, con esto evita realizar de nuevo el request al servicio y se procesa más rápido la información. 
 
 * SharedPreferences 
 
-![3](https://user-images.githubusercontent.com/54548688/144367059-7d04f41a-f14b-4fcc-b555-9657ff58d1ed.PNG)
+![3]()
 
-Se utiliza para almacenar la información de los coleccionistas en estructuras llave/valor. 
+Así mismo se decide no utilizar el almacenamiento persistente en disco con los SharedPreferences, por decisión del equipo, ya que este tipo de almacenamiento se utiliza frecuentemente para almacenar datos primitivos como números enteros, booleanos, strings. Por ejemplo para almacenar un booleano que le pueda indicar a la app si el usuario ya se encuentra logueado, un id del usuario o un token, entre otras. Por esta razón no es óptimo para almacenar objetos ya que sus estructuras pueden resultar complejas.
 
-![4](https://user-images.githubusercontent.com/54548688/144367187-66fa2162-4130-4c37-b131-5e6b843796b0.PNG)
+Además de esto es necesario serializar las clases que se van almacenar a través de la anotación @Serializable, pero existe un error con el tipo de dato Date, que no permite su serialización. Se buscó opciones para importar este tipo de datos de otra librería pero no se logró.
 
-Con esto, de manera similar a las estructuras de caché, al principio, si no encuentra información almacenada en los SharedPreferences, realiza la respectiva petición al servicio, una vez retorne el resultado, lo almacena en las preferencias para su consulta posterior. La diferencia con las estructuras de caché utilizadas anteriormente, es que estás persisten en la app, es decir, almacenan estos datos en disco. 
+
+![4]()
