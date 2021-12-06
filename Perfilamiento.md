@@ -3,7 +3,7 @@ Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 
 
 [Video recording profiler]()
 
-![Pixel_2_API_28_Profiler](https://user-images.githubusercontent.com/54548688/144783563-badb1406-2e59-4654-8443-9edd718cc66e.PNG)
+![Pixel_2_API_28_Profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Pixel_2_API_28.mp4?csf=1&web=1&e=oeYYQf)
 
 _Profiler general_ -> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 50%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos. 
 
@@ -21,9 +21,9 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 
 * Xiaomi Mi 10 (Api 30 )
 
-[Video recording profiler]( https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Profiler_Video.mp4?csf=1&web=1&e=0qpOQr )
+[Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Xiaomi_Mi_10.mp4?csf=1&web=1&e=EyQg6k)
 
-[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Xiaomi_Mi_10_Screenrecorder.mp4?csf=1&web=1&e=4P5aWD)
+[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Screenrecorder_Xiaomi_Mi_10.mp4?csf=1&web=1&e=WbzdNP)
 
 ![Xiaomi_Mi_10_Profiler](https://user-images.githubusercontent.com/54548688/144784761-af9650ca-ad83-4cdd-a12b-19cedaaf2d30.PNG)
 _Profiler general_ -> El uso de procesamiento en CPU presenta algunos picos que no sobrepasan el 20%, esto se debe a que el dispositivo tiene mejores recursos que el anterior por tanto el uso de cpu es más óptimo. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos con ciertos picos no significativos. 
@@ -43,9 +43,9 @@ _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene pico
 
 ## Samsung A20 (Api 27)
 
-[Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Profiler_Video.mp4?csf=1&web=1&e=u27RMh)
+[Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Samsung_A20.mp4?csf=1&web=1&e=Ycsqbu)
 
-[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Samsung_A20_Screenrecord.mp4?csf=1&web=1&e=E87CZN)
+[ScreenRecord navegacion app dispositivo](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/ScreenRecoder_Samsung_A20.mp4?csf=1&web=1&e=7f1l7S)
 
 ![Samsung_A20_Profiler](https://user-images.githubusercontent.com/54548688/144784973-87ddd6c4-15a2-4346-958b-bac7d0b40596.PNG)
 _Profiler general_-> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 40%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente una vez se navega dentro de la aplicación. El uso de red para las peticiones al servicio se realizan debido a la interación del usuario y el consumo de energía que se mantiene en niveles bajos con algunos picos que llegan a un nivel medium. 
