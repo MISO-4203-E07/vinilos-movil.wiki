@@ -15,6 +15,7 @@ Sprint 2
 * [Velocidad](Velocidad-Sprint-2)
 * [Estrategia de Pruebas](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Estrategia-de-Pruebas---Sprint-2)
 * [APK](https://github.com/MISO-4203-E07/vinilos-movil/wiki/sprint2-apk)
+* [Micro-optimizaciones](micro-optimizaciones-sprint2)
 
 Sprint 3
 * [Arquitectura](https://github.com/MISO-4203-E07/vinilos-movil/wiki/Arquitectura--Sprint-3)
