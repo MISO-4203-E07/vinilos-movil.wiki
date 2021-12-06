@@ -19,3 +19,5 @@ Como se evidencia en el código, se había implementado el uso de SharedPreferen
 Además de esto, al principio se pudo serializar la clase Collector porque no tenia propiedades como album, pero como se agrego para determinar los albumes que tiene el coleccionista, es necesario serializar las demás clases que se van almacenar a través de la anotación @Serializable, pero existe un error con el tipo de dato Date, que no permite su serialización. Se buscó opciones para importar este tipo de datos de otra librería pero no se logró.
 
 ![Serializable-date](https://user-images.githubusercontent.com/54548688/144784169-e1d21b8d-3d9b-4ae1-b4f7-0a1c728c2f87.png)
+
+Finalmente, se concluye que con las optimizaciones realizadas en esta sección, se tiene una aplicación más robusta, rápida al momento de acceder a los datos por el uso de caching y demás microoptimizaciones y buenas prácticas de consumo de memoria
