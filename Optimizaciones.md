@@ -2,7 +2,7 @@ Para este sprint se realizaron las mismas optimizaciones en el código para inco
 
 * Caché Manager 
 
-![cachemanager]()
+![cachemanager](https://user-images.githubusercontent.com/54548688/144784709-bbdcce05-c922-4994-ad84-36ba7fde7883.png)
 
 Se observa la implementación de estructuras con el uso de HashMap, para el almacenamiento en memoria de los performers, albums y collectors. 
 
