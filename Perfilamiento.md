@@ -1,17 +1,18 @@
-Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 1) en los siguientes dispositivos con los siguientes resultados:
+En este sprint también se ejecutó el perfilamiento de nuestra APP Vinilos (Sprint 3) y se comparó los resultados con los anteriores resultados. Esto se hizo en los siguientes dispositivos con los siguientes resultados:
+
 * Pixel 2 (API 28)
 
 [Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%203/Profiler_Pixel_2_API_28.mp4?csf=1&web=1&e=1BuX8G)
 
 ![Pixel_2_API_28_Profiler](https://user-images.githubusercontent.com/54548688/144786412-c29848e5-1d0a-4f8f-ba59-45b5a5935aa7.PNG)
 
-_Profiler general_ -> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 50%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos. 
+Se evidencia un significativo procesamiento en CPU y consumo de memoria en el inicio de la aplicación con algunos picos que no sobrepasan el 50% para CPU y 220Mb para RAM. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos. 
 
 ![Pixel_2_API_28_Cpu](https://user-images.githubusercontent.com/54548688/144783908-1d52afa6-3086-4390-b4b3-94fe3fe7ed18.png)
-_CPU_ -> Como se puede observar para este dispositivo los picos de CPU más altos llegan cerca del 50% destinados a la app. Lo demás son procesos del sistema operativo, se puede evidenciar la cantidad de Threads: 39 
+_CPU_ -> Como se puede observar para este dispositivo los picos de CPU más altos llegan cerca del 50% destinados a la app. Lo demás son procesos del sistema operativo, se puede evidenciar la cantidad de Threads: 32 
 
 ![Pixel_2_API_28_Ram](https://user-images.githubusercontent.com/54548688/144783963-715c7ef0-ac59-4088-9d56-cfd838255d07.png)
-_Memoria RAM_ -> Como se mencionó anteriormente el uso de memoria RAM se mantiene en el rango de los 100Mb – 105Mb, donde se observa que en el cambio de actividad se incrementa un poco el uso de memoria. En la gráfica se observa la cantidad de ram que ocupa el código, el stack, Java, gráficos, entre otros. 
+_Memoria RAM_ -> El uso de memoria RAM se mantiene en 96Mb, donde se observa que en el inicio de la actividad se consumo mucho espacio.
 
 ![Pixel_2_API_28_Network](https://user-images.githubusercontent.com/54548688/144784029-1e638ac4-3c96-4dea-b9cd-f26453a2d76d.png)
 _Network_ -> En cuanto al uso de red, se observan picos en las interacciones del usuario con la aplicación, sobretodo en los cambios de actividad, debido a que en ese momento sólo se utilizaba un esquema “Network only”, por tanto para cargar los albumes, artistas y coleccionistas siempre hace el llamado al service. 
@@ -67,3 +68,7 @@ _Network_-> En cuanto al uso de red, se observan las peticiones al servicio al i
 _Energy_-> Finalmente, para el consumo de energía se observan algunos picos altos de consumo que llegan a niveles medium. Al inicio de la aplicación y en interacciones con el usuario se genera un consumo adicional de energía que sobrepasa los niveles ‘light’. Como se dijo anteriormente, el consumo de energía también varía de dispositivo en dispositivo por las características específicas de cada uno. 
 
 * Conclusiones
+
+- Se logra evidenciar que el dispositivo Pixel 2 (API 28) es quien más procesamiento de cpu y consumo de energía tiene con respecto a los otros dispositivos.
+- Se observa que al inicio de la aplicación todos los dispositivos reportaron un leve incremento en el consumo de memoria RAM, esto puede deberse al uso de estructura de caché que se disponen para almacenar información de los albumes, performers y collectors.
+- En todos los dispositivos se disminuyen los llamados de red, debido a la implementación de caching, para almacenar información y consultarla más rápido.
