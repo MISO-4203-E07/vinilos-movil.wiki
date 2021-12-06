@@ -1,22 +1,22 @@
 Se ejecutó en el IDE Android Studio el perfilamiento de la APP Vinilos (Sprint 1) en los siguientes dispositivos con los siguientes resultados:
-* Pixel 3 (API 30)
+* Pixel 2 (API 28)
 
-[Video recording profiler](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_alzate253_uniandes_edu_co/Documents/MISO/8%20Movil/Sprints/Entregables%20Sprints/Sprint%202/Pixel_3_API_30_Profiler_Video.mp4?csf=1&web=1&e=sJsdTl)
+[Video recording profiler]()
 
-![Pixel_3_API_30_Profiler](https://user-images.githubusercontent.com/54548688/144361350-be8d9eeb-97ed-43d7-932f-0e866411d0c9.PNG)
+![Pixel_2_API_28_Profiler](https://user-images.githubusercontent.com/54548688/144783563-badb1406-2e59-4654-8443-9edd718cc66e.PNG)
 
 _Profiler general_ -> Se evidencia el uso de procesamiento en CPU con algunos picos que no sobrepasan el 50%. También se observa el uso de memoria RAM la cual se mantiene en cierto rango sin variar significativamente. El uso de red para las peticiones al servicio y el consumo de energía que se mantiene en niveles bajos. 
 
-![Pixel_3_API_30_Cpu](https://user-images.githubusercontent.com/54548688/144360891-957c6cbb-e36c-4a34-a9b8-7bfeaff29bca.PNG)
+![Pixel_2_API_28_Cpu](https://user-images.githubusercontent.com/54548688/144783908-1d52afa6-3086-4390-b4b3-94fe3fe7ed18.png)
 _CPU_ -> Como se puede observar para este dispositivo los picos de CPU más altos llegan cerca del 50% destinados a la app. Lo demás son procesos del sistema operativo, se puede evidenciar la cantidad de Threads: 39 
 
-![Pixel_3_API_30_Ram](https://user-images.githubusercontent.com/54548688/144361598-35fbfc2a-5700-406d-b09e-ad62eea09610.PNG)
+![Pixel_2_API_28_Ram](https://user-images.githubusercontent.com/54548688/144783963-715c7ef0-ac59-4088-9d56-cfd838255d07.png)
 _Memoria RAM_ -> Como se mencionó anteriormente el uso de memoria RAM se mantiene en el rango de los 100Mb – 105Mb, donde se observa que en el cambio de actividad se incrementa un poco el uso de memoria. En la gráfica se observa la cantidad de ram que ocupa el código, el stack, Java, gráficos, entre otros. 
 
-![Pixel_3_API_30_Network](https://user-images.githubusercontent.com/54548688/144361705-5ef2b0fe-fd05-45a6-bba5-d60fff367a96.PNG)
+![Pixel_2_API_28_Network](https://user-images.githubusercontent.com/54548688/144784029-1e638ac4-3c96-4dea-b9cd-f26453a2d76d.png)
 _Network_ -> En cuanto al uso de red, se observan picos en las interacciones del usuario con la aplicación, sobretodo en los cambios de actividad, debido a que en ese momento sólo se utilizaba un esquema “Network only”, por tanto para cargar los albumes, artistas y coleccionistas siempre hace el llamado al service. 
 
-![Pixel_3_API_30_Energy](https://user-images.githubusercontent.com/54548688/144361940-a7011d05-e57a-46b8-97dc-aea34642d395.PNG)
+![Pixel_2_API_28_Energy](https://user-images.githubusercontent.com/54548688/144784083-8d7657a4-2de7-4fb6-92fa-d6ddaecf6f0b.png)
 _Energy_ -> Finalmente, para el consumo de energía se observa que no tiene picos altos de consumo y no sobrepasa los niveles ‘light’.
 
 * Xiaomi Mi 10 (Api 30 )
