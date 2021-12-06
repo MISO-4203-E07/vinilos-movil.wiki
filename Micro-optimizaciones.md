@@ -4,12 +4,12 @@
 
 Se presentan los resultados de la inspección de código realizada al proyecto Vinilos, antes de realizar las microoptimizaciones. Los resultados se presentan a continuación: 
 
-![5](https://user-images.githubusercontent.com/54548688/144367462-910a0df2-744b-4783-be88-c3eb0290f49e.PNG)
+![5](https://user-images.githubusercontent.com/54548688/144786879-ff6f8492-3ff7-4f7a-acf4-f891d3ae95c1.PNG)
 Se puede evidenciar 32 warnings para la parte de Performance, agrupadas en 2 grupos de la siguiente forma: 
 
 * Invalidating All RecyclerView Data
 
-![6](https://user-images.githubusercontent.com/54548688/144367650-fc7a3d10-9755-437e-aceb-a4e5e98831b5.PNG)
+![6](https://user-images.githubusercontent.com/54548688/144786941-dd70ecd8-5d82-4eb0-8820-e75bc78a998d.PNG)
 Donde nos indica que el NotifyDataSetChange() no es la forma más eficiente de notificar cambios de eventos en los items del adaptador. 
 
 * Unused resources 
